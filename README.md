@@ -110,8 +110,4 @@ USER-CHURN-PREDICTION/
 
 └── README.md
 
-## Author
 
-Hassan Tarique
-
-Data Science Internship Project
